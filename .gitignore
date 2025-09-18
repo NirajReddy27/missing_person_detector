@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Environments
+venv/
+env/
+*.env
+*.venv
+
+# Anaconda
+*.conda
+*.ipynb_checkpoints
+*.lock
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal data (faces/photos)
+known_faces/
